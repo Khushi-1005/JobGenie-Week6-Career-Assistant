@@ -90,7 +90,7 @@ Run the interactive UI:
 
 streamlit run app_ui.py
 
-Then open `http://localhost:8501`.
+Then open `http://localhost:8505`.
 
 ## Sample Output
 
